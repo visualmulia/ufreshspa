@@ -1,0 +1,88 @@
+/* Testimonials Component Styling */
+
+.testimonials-section {
+  background-color: var(--bg-soft);
+  border-bottom: 1px solid rgba(45, 94, 67, 0.05);
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.review-card {
+  padding: 40px 30px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.review-rating {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 4px;
+}
+
+.star-icon {
+  font-size: 0.95rem;
+}
+
+.review-text {
+  font-size: 1rem;
+  color: var(--text-dark);
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1;
+}
+
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid rgba(45, 94, 67, 0.05);
+  padding-top: 20px;
+}
+
+.user-avatar {
+  font-size: 1.8rem;
+  background-color: var(--bg-soft);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(45, 94, 67, 0.08);
+}
+
+.user-name {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.user-status {
+  font-size: 0.8rem;
+  color: var(--accent-light);
+  font-weight: 700;
+}
+
+/* Responsive columns */
+@media (max-width: 1024px) {
+  .reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+}
